@@ -6,6 +6,8 @@ The ESP32 uses its hardware SPI lines for the 7-pin 3.3 V TFT. Power enters thro
 
 [![Open full-size wiring schematic](wiring.svg)](wiring.svg)
 
+[Run the LTspice model or view its screenshot](ltspice/README.md)
+
 ## Connections
 
 | From | To | Notes |

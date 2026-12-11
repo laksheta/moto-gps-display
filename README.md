@@ -8,6 +8,7 @@ A handlebar display that shows a large next-turn arrow and distance. The phone c
 
 ## Project files
 
+- [LTspice simulation](schematic/ltspice/README.md) with an editable schematic, screenshot, and reference measurements
 - [Bill of materials](bom/README.md) with quantities, prices and purchase links
 - [Wiring schematic](schematic/README.md) with pin connections and checks
 - [Visual overview](visuals/README.md) with its full-size drawing
