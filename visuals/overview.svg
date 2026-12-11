@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="427" viewBox="0 0 900 427" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">Moto GPS Display — Turn display preview</title><desc id="desc">Example maneuver and fallback after the BLE feed expires.</desc>
+<defs><marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L12 6L0 12Z" fill="#126953"/></marker></defs>
+<rect x="1" y="1" width="898" height="425" rx="16" fill="#fff" stroke="#b7c9d5"/>
+<rect x="1" y="1" width="898" height="7" rx="3" fill="#126953"/>
+<text x="28" y="44" fill="#16283a" font-size="26" font-weight="700">Turn display preview</text>
+<text x="28" y="69" fill="#42596d" font-size="15">Example maneuver and fallback after the BLE feed expires.</text>
+<rect x="119" y="91" width="262" height="270" rx="17" fill="#0d2220" stroke="#314f48" stroke-width="1.6"/>
+<rect x="130" y="104" width="240" height="240" rx="9" fill="#112c27" stroke="none" stroke-width="1.6"/>
+<path d="M205 244v-57q0-24 24-24h63v-30l50 44-50 43v-22h-48q-5 0-5 5v41z" fill="#aff0bb"/>
+<text x="250" y="302" font-size="48" fill="white" text-anchor="middle" font-weight="700">350 m</text>
+<rect x="519" y="91" width="262" height="270" rx="17" fill="#172730" stroke="#31444f" stroke-width="1.6"/>
+<rect x="530" y="104" width="240" height="240" rx="9" fill="#263842" stroke="none" stroke-width="1.6"/>
+<polyline points="615,212 685,212" fill="none" stroke="#dde6ea" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+<text x="650" y="263" font-size="23" fill="white" text-anchor="middle" font-weight="700">No route data</text>
+<text x="250" y="390" font-size="14" fill="#42596d" text-anchor="middle" font-weight="500">Valid right-turn message</text>
+<text x="650" y="390" font-size="14" fill="#42596d" text-anchor="middle" font-weight="500">After 5 s or on disconnect</text>
+</svg>
