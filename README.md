@@ -1,17 +1,15 @@
 # Moto GPS Display
 
-A handlebar display that shows a large next-turn arrow and distance. The phone calculates the route and sends the current maneuver over Bluetooth Low Energy to an ESP32.
+A handlebar display that shows a large next-turn arrow and distance. The phone calculates the route and sends the current maneuver over Bluetooth Low Energy to an ESP32. Parts for the base build cost about **Rp176.000–285.000** before shipping and tools.
 
-![Project overview](visuals/overview.svg)
-
-**Parts budget** Rp176.000–285.000 for the base build, before shipping and tools. See the BOM for price sources.
+[![Motorcycle handlebar display receiving turn instructions from a phone over Bluetooth Low Energy](visuals/overview.svg)](visuals/README.md)
 
 ## Project files
 
-- [LTspice simulation](schematic/ltspice/README.md) with an editable schematic, screenshot, and reference measurements
-- [Bill of materials](bom/README.md) with quantities, prices and purchase links
-- [Wiring schematic](schematic/README.md) with pin connections and checks
-- [Visual overview](visuals/README.md) with its full-size drawing
+- [Visual overview](visuals/README.md) of the phone-to-display connection and handlebar setup
+- [Bill of materials](bom/README.md) with quantities, prices, and purchase links
+- [Wiring schematic](schematic/README.md) for the ESP32, display, and USB power
+- [LTspice simulation](schematic/ltspice/README.md) of the display’s power circuit, with a screenshot and reference measurements
 
 ## First build
 
