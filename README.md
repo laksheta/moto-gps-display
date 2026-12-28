@@ -15,3 +15,8 @@ The display layout and BLE message format are documented, and the power circuit 
 - [LTspice power model](schematic/ltspice/README.md)
 - [Build and test plan, including the BLE payload](tests/README.md)
 - [Bill of materials](bom/README.md)
+
+---
+
+**Created by** kl · [krishnalaksheta@gmail.com](mailto:krishnalaksheta@gmail.com)  
+**Generated with** AI: Codex (OpenAI)
